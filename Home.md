@@ -2,7 +2,7 @@
 <b>: English Voice to Korean Text</b> <br>
 ## <b>* Contents *</b>
 1. [Project Overview](https://github.com/damin0912/subtitle_auto_generation_/wiki/1.-Project-Overview)
-2. Installation Setup
+2. [Installation Setup](https://github.com/damin0912/subtitle_auto_generation_/wiki/2.-Installation-Setup)
 3. APIs and Libraries Used in our work
 
 ## <b>* Team Member *</b>
