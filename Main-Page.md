@@ -9,6 +9,6 @@
 
 
 <br> <b>* Team Member *</b> <br>
-* Gachon University, Department of Software, Jun Gong <br>
-* Gachon University, Department of Software, Cho Kyeongho <br>
-* Gachon University, Department of Software, Oh Anyeseu <br>
+* Gachon University, Department of Software, [Jun Gong](https://github.com/walkingpuppy) <br>
+* Gachon University, Department of Software, [Cho Kyeongho](https://github.com/Jo-kyeong-ho) <br>
+* Gachon University, Department of Software, [Oh Anyeseu](https://github.com/damin0912) <br>
