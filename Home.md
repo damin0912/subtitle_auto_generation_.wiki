@@ -1,7 +1,7 @@
 ## Video Subtitle Auto-generation Program
 <b>: English Voice to Korean Text</b> <br>
 ## <b>* Contents *</b>
-1. Project Overview
+1. [Project Overview](https://github.com/damin0912/subtitle_auto_generation_/wiki/Project-Overview)
 2. Installation Setup
 3. APIs and Libraries Used in our work
 
