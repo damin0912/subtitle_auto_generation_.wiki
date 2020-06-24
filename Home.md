@@ -8,6 +8,9 @@
 5. [Documentation/(2019, Fall)](https://github.com/damin0912/subtitle_auto_generation_/wiki/5.-Documentation-(Fall,-2019)) (using Powerpoint)
 6. [Documentation/(2020, Spring)](https://github.com/damin0912/subtitle_auto_generation_/wiki/6.-Documentation-(Spring,-2020)) (using Powerpoint)
 
+
+Final Presentation Youtube Link : [ CLICK THIS! ]()
+
 ## <b>* Team Member *</b>
 * Gachon University, Department of Software, [Jun Gong](https://github.com/walkingpuppy) <br>
 * Gachon University, Department of Software, [Cho Kyeongho](https://github.com/Jo-kyeong-ho) <br>
