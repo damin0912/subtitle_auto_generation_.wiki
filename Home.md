@@ -9,7 +9,7 @@
 6. [Documentation/(2020, Spring)](https://github.com/damin0912/subtitle_auto_generation_/wiki/6.-Documentation-(Spring,-2020)) (using Powerpoint)
 
 
-<b>Final Presentation Youtube Link : [ CLICK THIS! ]()</b>
+<b>Final Presentation Youtube Link : [ CLICK THIS! ](https://youtu.be/VhE9n690DnY)</b>
 
 ## <b>* Team Member *</b>
 * Gachon University, Department of Software, [Jun Gong](https://github.com/walkingpuppy) <br>
